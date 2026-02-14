@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh; /* height ki jagah min-height behtar hai */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5; /* Thoda sa background color professional lagta hai */
+    padding: 20px; /* Mobile par container screen se na chipke */
+}
+
+.forgot-container {
+    width: 100%; /* Mobile ke liye */
+    max-width: 500px; /* Baray screens ke liye max limit */
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 20px; /* Thoda kam radius mobile par zyada suit karta hai */
+    padding: 40px 20px; /* Padding adjust ki */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Inputs aur Button ko center karne ka asaan tarika */
+input, button {
+    width: 100%; /* Container ki poori width le lega */
+    max-width: 350px; /* Input zyada lamba na ho */
+    padding: 12px;
+    margin: 15px auto; /* Auto se center ho jayega aur left margin ki zaroorat nahi */
+    display: block; /* Flex ki jagah block center ke liye behtar hai */
+    font-weight: bold;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #166fe5;
+    font-size: 18px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #145db2;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #166fe5;
+    text-decoration: none;
+}
+
+/* 📱 Mobile Responsive Query */
+@media (max-width: 480px) {
+    .forgot-container {
+        padding: 30px 15px;
+    }
+    
+    h2 {
+        font-size: 20px;
+    }
+
+    input, button {
+        max-width: 100%; /* Mobile par poori jagah lega */
+    }
+}
